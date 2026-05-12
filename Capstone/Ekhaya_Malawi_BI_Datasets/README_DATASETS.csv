@@ -1,0 +1,10 @@
+file,description
+Raw/ekhaya_raw_sales_transactions.csv,"Flat transactional retail sales data for Ekhaya stores in Malawi. Suitable for cleaning, staging, ETL, and warehouse loading."
+StarSchema/dim_customer.csv,"Customer dimension with segment, district, region, gender, and loyalty membership."
+StarSchema/dim_date.csv,Date dimension with date hierarchy attributes.
+StarSchema/dim_product.csv,"Product dimension with category, subcategory, and base price."
+StarSchema/dim_store.csv,Store dimension for Ekhaya branches across Malawi.
+StarSchema/dim_district.csv,District dimension mapped to region.
+StarSchema/dim_promotion.csv,Promotion dimension for seasonal Ekhaya campaigns.
+StarSchema/fact_sales.csv,Fact table containing transactional sales measures.
+SCD/customer_segment_changes.csv,Sample change events for Lab 6 Slowly Changing Dimensions.

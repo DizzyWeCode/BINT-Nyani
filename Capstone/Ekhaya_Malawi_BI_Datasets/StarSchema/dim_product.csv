@@ -1,0 +1,31 @@
+product_id,product_name,category,subcategory,base_price_mwk
+P001,Likuni Phala 1kg,Groceries,Staples,1800
+P002,Sobo Squash 2L,Beverages,Soft Drinks,4200
+P003,Chambo Frozen Pack,Frozen Foods,Fish,8500
+P004,Kulima Gold Rice 2kg,Groceries,Staples,6500
+P005,Sunseed Cooking Oil 2L,Groceries,Oil,8200
+P006,Cane Sugar 2kg,Groceries,Sugar,5200
+P007,Soap Bar,Household,Cleaning,900
+P008,Detergent 1kg,Household,Cleaning,3700
+P009,Toilet Tissue 4 Pack,Household,Paper,2900
+P010,Milk Powder 400g,Groceries,Dairy,5600
+P011,Maheu Original 500ml,Beverages,Traditional Drinks,1100
+P012,Coca-Cola 2L,Beverages,Soft Drinks,2500
+P013,Fanta Orange 2L,Beverages,Soft Drinks,2500
+P014,Airtime Voucher MWK 1000,Digital,Airtime,1000
+P015,Airtime Voucher MWK 2000,Digital,Airtime,2000
+P016,Bread Loaf,Bakery,Bread,1800
+P017,Eggs Tray 30,Groceries,Poultry,10500
+P018,Chicken Frozen 1.2kg,Frozen Foods,Poultry,9800
+P019,Peanut Butter 500g,Groceries,Spread,4300
+P020,Bottled Water 1.5L,Beverages,Water,900
+P021,Tea Leaves 250g,Groceries,Tea,2600
+P022,Biscuits Family Pack,Snacks,Biscuits,2200
+P023,Irish Potatoes 5kg,Fresh Produce,Vegetables,7000
+P024,Tomatoes 1kg,Fresh Produce,Vegetables,1800
+P025,Onions 1kg,Fresh Produce,Vegetables,1600
+P026,Bathing Soap 175g,Personal Care,Soap,1200
+P027,Toothpaste 140ml,Personal Care,Oral Care,2600
+P028,Sanitary Pads 10 Pack,Personal Care,Hygiene,3400
+P029,Notebook A4,Stationery,Books,2000
+P030,Pens 10 Pack,Stationery,Writing,1800

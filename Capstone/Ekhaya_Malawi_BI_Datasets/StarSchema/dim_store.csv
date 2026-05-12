@@ -1,0 +1,13 @@
+store_id,store_name,district_id,district_name,region
+S001,Ekhaya Blantyre Main,D009,Blantyre City,Southern
+S002,Ekhaya Limbe,D009,Blantyre City,Southern
+S003,Ekhaya Zomba,D010,Zomba City,Southern
+S004,Ekhaya Mangochi,D011,Mangochi,Southern
+S005,Ekhaya Thyolo,D012,Thyolo,Southern
+S006,Ekhaya Lilongwe City Centre,D005,Lilongwe City,Central
+S007,Ekhaya Area 25,D005,Lilongwe City,Central
+S008,Ekhaya Salima,D007,Salima,Central
+S009,Ekhaya Kasungu,D006,Kasungu,Central
+S010,Ekhaya Mzuzu,D001,Mzuzu City,Northern
+S011,Ekhaya Karonga,D002,Karonga,Northern
+S012,Ekhaya Mzimba,D004,Mzimba,Northern

@@ -1,0 +1,701 @@
+customer_id,customer_name,customer_segment,district_name,region,gender,loyalty_member
+C0001,Yamikani Jere,SME,Mzuzu City,Northern,F,No
+C0002,Ellen Mkandawire,Household,Mangochi,Southern,M,No
+C0003,Yamikani Chirwa,SME,Kasungu,Central,F,No
+C0004,Lloyd Nkhoma,Hospitality,Dedza,Central,M,No
+C0005,Peter Kumwenda,Civil Servant,Dedza,Central,F,Yes
+C0006,Esther Mkandawire,Household,Lilongwe City,Central,F,No
+C0007,Dalitso Nkhoma,SME,Zomba City,Southern,F,No
+C0008,Aubrey Chirwa,Household,Salima,Central,F,No
+C0009,Chikondi Nkhoma,Household,Salima,Central,F,No
+C0010,Mphatso Phiri,Civil Servant,Lilongwe City,Central,M,Yes
+C0011,Fatsani Phiri,Student,Salima,Central,F,No
+C0012,Aubrey Banda,Household,Mzuzu City,Northern,M,Yes
+C0013,Dalitso Daka,SME,Karonga,Northern,F,No
+C0014,Mercy Chirwa,Student,Blantyre City,Southern,F,No
+C0015,Bright Mbewe,Student,Salima,Central,F,No
+C0016,Gift Jere,Student,Thyolo,Southern,F,No
+C0017,Bright Chimango,Household,Dedza,Central,F,No
+C0018,Ellen Daka,Student,Mangochi,Southern,F,No
+C0019,Mphatso Chimango,Hospitality,Dedza,Central,M,Yes
+C0020,Mercy Phiri,Household,Mangochi,Southern,M,Yes
+C0021,Peter Mkandawire,Household,Thyolo,Southern,M,No
+C0022,Fatsani Mbewe,Civil Servant,Mzimba,Northern,M,Yes
+C0023,Aubrey Mvula,Household,Rumphi,Northern,F,Yes
+C0024,Esther Mbewe,SME,Karonga,Northern,F,Yes
+C0025,Chikondi Chimango,Student,Karonga,Northern,F,No
+C0026,Gift Jere,Student,Salima,Central,M,No
+C0027,Aubrey Kumwenda,Hospitality,Mangochi,Southern,M,No
+C0028,Mphatso Kumwenda,SME,Kasungu,Central,M,No
+C0029,Esther Mkandawire,Student,Karonga,Northern,M,Yes
+C0030,Dalitso Phiri,Student,Mzimba,Northern,F,No
+C0031,Patricia Mkandawire,Student,Zomba City,Southern,M,No
+C0032,Lloyd Mhone,Household,Thyolo,Southern,M,Yes
+C0033,Bright Mkandawire,Household,Lilongwe City,Central,F,Yes
+C0034,Tapiwa Kumwenda,Household,Karonga,Northern,M,Yes
+C0035,Esther Mhone,SME,Thyolo,Southern,M,No
+C0036,Ellen Mkandawire,Household,Mzuzu City,Northern,F,Yes
+C0037,Chikondi Nkhoma,Civil Servant,Blantyre City,Southern,F,No
+C0038,Austin Mvula,Hospitality,Lilongwe City,Central,M,No
+C0039,Tadala Chimango,Household,Rumphi,Northern,M,No
+C0040,Ellen Daka,Civil Servant,Mzimba,Northern,F,No
+C0041,Yamikani Chimango,Household,Rumphi,Northern,F,No
+C0042,Lloyd Kumwenda,Hospitality,Thyolo,Southern,F,Yes
+C0043,Dalitso Mvula,Household,Kasungu,Central,F,No
+C0044,Dalitso Chirwa,Household,Blantyre City,Southern,M,Yes
+C0045,Yamikani Daka,Household,Mzimba,Northern,M,No
+C0046,Aubrey Daka,Household,Blantyre City,Southern,M,No
+C0047,Dalitso Chimango,Household,Rumphi,Northern,M,No
+C0048,Peter Mbewe,Household,Blantyre City,Southern,M,Yes
+C0049,Peter Kumwenda,Student,Blantyre City,Southern,F,Yes
+C0050,Fatsani Mkandawire,Student,Dedza,Central,M,No
+C0051,Ellen Chimango,Civil Servant,Dedza,Central,F,No
+C0052,Dalitso Kumwenda,Household,Rumphi,Northern,M,No
+C0053,Patricia Chirwa,Hospitality,Karonga,Northern,F,No
+C0054,Fatsani Mbewe,SME,Zomba City,Southern,F,No
+C0055,Chikondi Banda,Household,Kasungu,Central,M,No
+C0056,Thokozani Daka,Student,Karonga,Northern,M,No
+C0057,Lloyd Mhone,Household,Mzimba,Northern,F,No
+C0058,Ellen Mhone,SME,Dedza,Central,M,Yes
+C0059,Gift Chirwa,SME,Mzimba,Northern,M,Yes
+C0060,Tapiwa Chimango,Household,Kasungu,Central,M,No
+C0061,Dalitso Mhone,Student,Rumphi,Northern,F,No
+C0062,Ellen Mhone,Household,Thyolo,Southern,F,Yes
+C0063,Patricia Mkandawire,Student,Dedza,Central,F,No
+C0064,Tadala Mbewe,Student,Kasungu,Central,M,No
+C0065,Mercy Mhone,Household,Kasungu,Central,M,No
+C0066,Yamikani Mhone,Student,Lilongwe City,Central,M,Yes
+C0067,Ellen Mbewe,Civil Servant,Kasungu,Central,M,No
+C0068,Aubrey Mvula,Household,Rumphi,Northern,F,No
+C0069,Patricia Chimango,Household,Mangochi,Southern,M,No
+C0070,Dalitso Phiri,Hospitality,Blantyre City,Southern,F,Yes
+C0071,Tapiwa Mhone,Student,Rumphi,Northern,F,Yes
+C0072,Gift Phiri,Household,Dedza,Central,M,Yes
+C0073,Brenda Chimango,Hospitality,Blantyre City,Southern,M,No
+C0074,Patricia Mvula,Household,Blantyre City,Southern,M,No
+C0075,Aubrey Banda,Hospitality,Thyolo,Southern,F,No
+C0076,Mphatso Banda,Civil Servant,Zomba City,Southern,M,Yes
+C0077,Aubrey Nkhoma,Household,Karonga,Northern,M,No
+C0078,Peter Phiri,Household,Blantyre City,Southern,M,No
+C0079,Lloyd Chirwa,Household,Mangochi,Southern,M,Yes
+C0080,Austin Phiri,Household,Dedza,Central,F,No
+C0081,Lloyd Banda,Household,Zomba City,Southern,F,No
+C0082,Peter Mbewe,Civil Servant,Mzuzu City,Northern,M,No
+C0083,Gift Mvula,Student,Mangochi,Southern,M,No
+C0084,Chikondi Jere,Household,Mzuzu City,Northern,M,No
+C0085,Esther Nkhoma,Student,Blantyre City,Southern,F,Yes
+C0086,Dalitso Chimango,Student,Dedza,Central,M,No
+C0087,Thokozani Mkandawire,Household,Kasungu,Central,M,Yes
+C0088,Austin Mhone,Household,Mzimba,Northern,M,No
+C0089,Esther Mvula,Household,Kasungu,Central,F,No
+C0090,Lloyd Chimango,Student,Rumphi,Northern,M,No
+C0091,Ellen Mbewe,Household,Kasungu,Central,M,Yes
+C0092,Mphatso Kumwenda,Household,Mangochi,Southern,M,No
+C0093,Memory Mvula,SME,Thyolo,Southern,F,No
+C0094,Esther Mbewe,Household,Mzimba,Northern,F,No
+C0095,Ellen Kumwenda,Household,Lilongwe City,Central,M,No
+C0096,Bright Mvula,SME,Mangochi,Southern,M,No
+C0097,Ellen Chirwa,Student,Blantyre City,Southern,M,No
+C0098,Bright Banda,Hospitality,Blantyre City,Southern,M,Yes
+C0099,Yamikani Kumwenda,SME,Mzimba,Northern,M,No
+C0100,Mphatso Banda,Household,Mzuzu City,Northern,F,No
+C0101,Gift Daka,SME,Mzuzu City,Northern,F,No
+C0102,Gift Banda,Household,Lilongwe City,Central,M,Yes
+C0103,Chikondi Mkandawire,Household,Lilongwe City,Central,F,No
+C0104,Dalitso Jere,Household,Mzimba,Northern,M,No
+C0105,Fatsani Mhone,Household,Zomba City,Southern,M,Yes
+C0106,Mercy Phiri,Hospitality,Mzuzu City,Northern,F,No
+C0107,Dalitso Mhone,Civil Servant,Zomba City,Southern,F,No
+C0108,Esther Nkhoma,Household,Kasungu,Central,M,No
+C0109,Memory Mvula,SME,Mzimba,Northern,F,No
+C0110,Esther Mkandawire,Student,Thyolo,Southern,F,No
+C0111,Brenda Kumwenda,Household,Dedza,Central,M,No
+C0112,Lloyd Jere,Household,Zomba City,Southern,M,No
+C0113,Aubrey Nkhoma,Household,Mzuzu City,Northern,M,No
+C0114,Austin Daka,Household,Mangochi,Southern,M,No
+C0115,Mphatso Mkandawire,Household,Blantyre City,Southern,F,No
+C0116,Bright Banda,Household,Dedza,Central,F,No
+C0117,Brenda Daka,SME,Thyolo,Southern,F,No
+C0118,Memory Banda,Household,Salima,Central,M,No
+C0119,Peter Banda,Household,Mzuzu City,Northern,F,No
+C0120,Aubrey Daka,Student,Rumphi,Northern,F,No
+C0121,Brenda Mhone,Student,Rumphi,Northern,M,No
+C0122,Chikondi Mvula,Household,Thyolo,Southern,F,Yes
+C0123,Ellen Chirwa,Hospitality,Blantyre City,Southern,M,No
+C0124,Ellen Mvula,Household,Lilongwe City,Central,F,No
+C0125,Memory Daka,Household,Mangochi,Southern,M,Yes
+C0126,Memory Kumwenda,Household,Dedza,Central,F,No
+C0127,Tapiwa Kumwenda,Civil Servant,Dedza,Central,F,Yes
+C0128,Peter Kumwenda,Household,Lilongwe City,Central,M,Yes
+C0129,Mphatso Kumwenda,Student,Lilongwe City,Central,M,Yes
+C0130,Fatsani Mvula,Household,Salima,Central,M,Yes
+C0131,Gift Mvula,Civil Servant,Mzimba,Northern,M,Yes
+C0132,Tapiwa Mhone,Household,Mangochi,Southern,M,No
+C0133,Dalitso Kumwenda,Student,Mangochi,Southern,F,Yes
+C0134,Fatsani Mhone,Household,Zomba City,Southern,M,Yes
+C0135,Memory Jere,Household,Salima,Central,M,Yes
+C0136,Ellen Mhone,Civil Servant,Mangochi,Southern,F,No
+C0137,Aubrey Phiri,Civil Servant,Salima,Central,F,No
+C0138,Ellen Mkandawire,Household,Lilongwe City,Central,F,Yes
+C0139,Tapiwa Phiri,Household,Mangochi,Southern,M,Yes
+C0140,Brenda Chirwa,Student,Blantyre City,Southern,M,Yes
+C0141,Chikondi Phiri,Student,Mzuzu City,Northern,M,No
+C0142,Aubrey Daka,Civil Servant,Salima,Central,M,No
+C0143,Mercy Kumwenda,Household,Lilongwe City,Central,F,No
+C0144,Peter Daka,Household,Rumphi,Northern,M,Yes
+C0145,Memory Banda,Household,Lilongwe City,Central,F,Yes
+C0146,Gift Mvula,Household,Thyolo,Southern,M,No
+C0147,Gift Mkandawire,Hospitality,Kasungu,Central,F,No
+C0148,Esther Mkandawire,Hospitality,Mzimba,Northern,F,No
+C0149,Brenda Phiri,Household,Thyolo,Southern,M,No
+C0150,Lloyd Chimango,Hospitality,Thyolo,Southern,M,No
+C0151,Tapiwa Mkandawire,Hospitality,Dedza,Central,M,Yes
+C0152,Esther Chimango,Hospitality,Dedza,Central,M,No
+C0153,Brenda Nkhoma,Hospitality,Blantyre City,Southern,M,Yes
+C0154,Fatsani Nkhoma,Student,Thyolo,Southern,F,No
+C0155,Tapiwa Daka,Student,Mangochi,Southern,M,No
+C0156,Peter Mvula,Household,Mangochi,Southern,M,No
+C0157,Yamikani Mbewe,Household,Lilongwe City,Central,F,No
+C0158,Yamikani Kumwenda,Civil Servant,Dedza,Central,F,No
+C0159,Memory Phiri,Student,Mzuzu City,Northern,M,No
+C0160,Tadala Jere,Household,Blantyre City,Southern,F,No
+C0161,Memory Daka,Household,Zomba City,Southern,F,No
+C0162,Yamikani Mkandawire,Household,Blantyre City,Southern,F,No
+C0163,Mercy Mbewe,SME,Lilongwe City,Central,M,No
+C0164,Esther Phiri,Hospitality,Dedza,Central,M,No
+C0165,Fatsani Jere,Household,Mzuzu City,Northern,M,Yes
+C0166,Memory Mbewe,Household,Salima,Central,M,No
+C0167,Tapiwa Phiri,Household,Salima,Central,M,No
+C0168,Chikondi Kumwenda,Student,Mangochi,Southern,F,No
+C0169,Tapiwa Kumwenda,Household,Thyolo,Southern,F,No
+C0170,Chikondi Banda,Hospitality,Lilongwe City,Central,F,Yes
+C0171,Yamikani Chirwa,SME,Mzimba,Northern,F,No
+C0172,Chikondi Mbewe,Household,Rumphi,Northern,M,No
+C0173,Yamikani Phiri,Household,Salima,Central,M,No
+C0174,Peter Nkhoma,Hospitality,Thyolo,Southern,F,No
+C0175,Gift Jere,Hospitality,Rumphi,Northern,F,No
+C0176,Aubrey Nkhoma,SME,Mangochi,Southern,M,No
+C0177,Lloyd Banda,Civil Servant,Blantyre City,Southern,F,Yes
+C0178,Bright Jere,SME,Mzuzu City,Northern,M,No
+C0179,Lloyd Chirwa,SME,Mzimba,Northern,M,Yes
+C0180,Lloyd Mhone,SME,Salima,Central,M,No
+C0181,Patricia Daka,Student,Blantyre City,Southern,M,No
+C0182,Yamikani Daka,Hospitality,Kasungu,Central,M,No
+C0183,Gift Mkandawire,Household,Rumphi,Northern,F,No
+C0184,Tapiwa Kumwenda,Household,Thyolo,Southern,F,Yes
+C0185,Fatsani Jere,Student,Mzuzu City,Northern,M,No
+C0186,Tadala Chimango,Civil Servant,Lilongwe City,Central,F,No
+C0187,Patricia Banda,Student,Kasungu,Central,F,No
+C0188,Fatsani Chimango,Household,Thyolo,Southern,M,No
+C0189,Mercy Mbewe,Civil Servant,Lilongwe City,Central,M,No
+C0190,Yamikani Mbewe,Student,Zomba City,Southern,F,No
+C0191,Patricia Jere,Household,Karonga,Northern,M,No
+C0192,Esther Banda,Household,Karonga,Northern,M,No
+C0193,Peter Jere,Student,Mzuzu City,Northern,F,Yes
+C0194,Brenda Mkandawire,Household,Mzuzu City,Northern,F,Yes
+C0195,Tadala Chimango,Household,Rumphi,Northern,F,No
+C0196,Yamikani Mvula,Student,Dedza,Central,M,No
+C0197,Lloyd Phiri,Household,Rumphi,Northern,M,No
+C0198,Yamikani Banda,Household,Thyolo,Southern,M,No
+C0199,Thokozani Mkandawire,SME,Kasungu,Central,M,No
+C0200,Gift Nkhoma,Student,Mzuzu City,Northern,M,No
+C0201,Fatsani Banda,Household,Mangochi,Southern,M,No
+C0202,Patricia Nkhoma,Household,Rumphi,Northern,F,No
+C0203,Thokozani Jere,Student,Dedza,Central,F,Yes
+C0204,Patricia Kumwenda,Hospitality,Rumphi,Northern,F,No
+C0205,Bright Chirwa,Student,Thyolo,Southern,M,No
+C0206,Patricia Daka,SME,Zomba City,Southern,F,No
+C0207,Austin Mvula,Hospitality,Karonga,Northern,M,No
+C0208,Memory Mkandawire,Civil Servant,Zomba City,Southern,M,No
+C0209,Chikondi Daka,Student,Zomba City,Southern,M,No
+C0210,Peter Daka,Student,Karonga,Northern,F,Yes
+C0211,Peter Kumwenda,Household,Lilongwe City,Central,M,No
+C0212,Tapiwa Mvula,Household,Blantyre City,Southern,M,No
+C0213,Austin Banda,Household,Kasungu,Central,M,No
+C0214,Chikondi Mbewe,Civil Servant,Rumphi,Northern,F,No
+C0215,Peter Mhone,SME,Kasungu,Central,F,No
+C0216,Patricia Mbewe,Household,Karonga,Northern,F,Yes
+C0217,Mercy Mvula,Civil Servant,Mzimba,Northern,M,No
+C0218,Esther Phiri,Civil Servant,Salima,Central,M,No
+C0219,Memory Mkandawire,Hospitality,Blantyre City,Southern,F,Yes
+C0220,Tadala Daka,Hospitality,Blantyre City,Southern,F,No
+C0221,Ellen Mbewe,SME,Rumphi,Northern,M,No
+C0222,Mercy Daka,Household,Salima,Central,M,No
+C0223,Ellen Chimango,SME,Kasungu,Central,M,No
+C0224,Mercy Banda,SME,Rumphi,Northern,M,No
+C0225,Chikondi Daka,Civil Servant,Dedza,Central,M,No
+C0226,Austin Mhone,Household,Dedza,Central,F,Yes
+C0227,Tadala Chirwa,Student,Mangochi,Southern,F,No
+C0228,Ellen Mvula,SME,Mzuzu City,Northern,F,No
+C0229,Bright Chimango,Household,Zomba City,Southern,M,No
+C0230,Gift Chirwa,Civil Servant,Blantyre City,Southern,F,Yes
+C0231,Peter Mbewe,SME,Blantyre City,Southern,M,No
+C0232,Mercy Chirwa,Hospitality,Zomba City,Southern,F,No
+C0233,Gift Jere,Household,Kasungu,Central,F,Yes
+C0234,Aubrey Daka,SME,Dedza,Central,M,Yes
+C0235,Aubrey Mkandawire,Household,Lilongwe City,Central,M,Yes
+C0236,Dalitso Daka,SME,Kasungu,Central,F,No
+C0237,Esther Mbewe,SME,Mzimba,Northern,M,Yes
+C0238,Brenda Mvula,Hospitality,Dedza,Central,F,No
+C0239,Patricia Mvula,Household,Mangochi,Southern,F,No
+C0240,Dalitso Banda,Household,Thyolo,Southern,M,No
+C0241,Gift Mkandawire,Student,Salima,Central,F,Yes
+C0242,Patricia Banda,SME,Lilongwe City,Central,M,No
+C0243,Memory Phiri,Civil Servant,Mzuzu City,Northern,F,No
+C0244,Fatsani Jere,Hospitality,Mzimba,Northern,F,Yes
+C0245,Peter Chimango,Student,Blantyre City,Southern,M,No
+C0246,Tapiwa Mvula,Household,Zomba City,Southern,F,No
+C0247,Yamikani Banda,Household,Mangochi,Southern,M,No
+C0248,Peter Chirwa,Household,Mangochi,Southern,M,Yes
+C0249,Esther Mbewe,Student,Rumphi,Northern,M,No
+C0250,Esther Banda,Student,Salima,Central,F,No
+C0251,Bright Kumwenda,Household,Mzuzu City,Northern,M,Yes
+C0252,Peter Mkandawire,Student,Kasungu,Central,F,No
+C0253,Memory Mkandawire,Civil Servant,Salima,Central,F,Yes
+C0254,Yamikani Phiri,Household,Kasungu,Central,F,No
+C0255,Thokozani Chimango,Student,Thyolo,Southern,M,No
+C0256,Bright Jere,Civil Servant,Mangochi,Southern,M,No
+C0257,Peter Mbewe,SME,Thyolo,Southern,M,No
+C0258,Fatsani Banda,SME,Salima,Central,M,No
+C0259,Esther Daka,Household,Zomba City,Southern,M,Yes
+C0260,Brenda Mvula,Hospitality,Blantyre City,Southern,F,No
+C0261,Fatsani Mbewe,Household,Lilongwe City,Central,M,No
+C0262,Peter Mbewe,Household,Dedza,Central,F,Yes
+C0263,Gift Mvula,Student,Karonga,Northern,M,No
+C0264,Bright Chirwa,Student,Karonga,Northern,M,No
+C0265,Chikondi Nkhoma,SME,Mzimba,Northern,F,Yes
+C0266,Dalitso Kumwenda,Student,Blantyre City,Southern,F,Yes
+C0267,Gift Mkandawire,Household,Rumphi,Northern,M,Yes
+C0268,Memory Chimango,SME,Salima,Central,F,No
+C0269,Ellen Banda,Household,Rumphi,Northern,M,No
+C0270,Memory Jere,SME,Blantyre City,Southern,F,Yes
+C0271,Peter Mvula,Household,Thyolo,Southern,F,No
+C0272,Memory Banda,Household,Kasungu,Central,F,Yes
+C0273,Yamikani Mkandawire,Student,Mzimba,Northern,F,Yes
+C0274,Chikondi Jere,SME,Blantyre City,Southern,M,Yes
+C0275,Mphatso Jere,SME,Karonga,Northern,F,Yes
+C0276,Fatsani Chirwa,Household,Blantyre City,Southern,M,No
+C0277,Peter Mvula,Household,Zomba City,Southern,M,No
+C0278,Lloyd Nkhoma,Household,Dedza,Central,M,No
+C0279,Austin Mvula,Student,Blantyre City,Southern,F,No
+C0280,Yamikani Jere,Household,Lilongwe City,Central,F,No
+C0281,Dalitso Phiri,SME,Lilongwe City,Central,M,Yes
+C0282,Mphatso Kumwenda,Household,Mangochi,Southern,M,Yes
+C0283,Tapiwa Nkhoma,Hospitality,Kasungu,Central,M,Yes
+C0284,Fatsani Daka,Hospitality,Lilongwe City,Central,M,No
+C0285,Yamikani Jere,Student,Karonga,Northern,M,Yes
+C0286,Dalitso Mhone,Household,Mzuzu City,Northern,F,No
+C0287,Yamikani Mkandawire,SME,Blantyre City,Southern,M,No
+C0288,Ellen Chirwa,Household,Mzuzu City,Northern,M,Yes
+C0289,Gift Daka,Household,Kasungu,Central,M,Yes
+C0290,Aubrey Nkhoma,Household,Blantyre City,Southern,M,No
+C0291,Gift Phiri,Student,Salima,Central,F,No
+C0292,Mphatso Phiri,Hospitality,Rumphi,Northern,F,No
+C0293,Dalitso Mbewe,Student,Salima,Central,F,Yes
+C0294,Tapiwa Daka,SME,Mangochi,Southern,F,No
+C0295,Austin Mvula,Household,Blantyre City,Southern,M,Yes
+C0296,Mercy Kumwenda,SME,Dedza,Central,M,No
+C0297,Ellen Mkandawire,Household,Mzuzu City,Northern,M,Yes
+C0298,Mercy Jere,Hospitality,Karonga,Northern,M,No
+C0299,Dalitso Kumwenda,Civil Servant,Rumphi,Northern,F,No
+C0300,Mercy Mvula,Household,Dedza,Central,M,No
+C0301,Brenda Mhone,Household,Dedza,Central,M,No
+C0302,Austin Chimango,Household,Thyolo,Southern,F,No
+C0303,Gift Jere,Household,Lilongwe City,Central,F,No
+C0304,Patricia Nkhoma,Civil Servant,Thyolo,Southern,M,No
+C0305,Bright Chirwa,Civil Servant,Blantyre City,Southern,F,Yes
+C0306,Thokozani Mhone,Household,Karonga,Northern,M,Yes
+C0307,Esther Daka,Household,Kasungu,Central,M,No
+C0308,Thokozani Kumwenda,Household,Mzuzu City,Northern,F,Yes
+C0309,Tapiwa Jere,Household,Kasungu,Central,M,No
+C0310,Yamikani Jere,Student,Zomba City,Southern,F,Yes
+C0311,Tapiwa Mhone,Household,Kasungu,Central,F,Yes
+C0312,Tapiwa Mvula,SME,Thyolo,Southern,M,No
+C0313,Peter Daka,Household,Blantyre City,Southern,F,Yes
+C0314,Tapiwa Chirwa,Civil Servant,Kasungu,Central,F,No
+C0315,Mercy Mvula,Student,Mangochi,Southern,M,Yes
+C0316,Peter Phiri,Civil Servant,Mangochi,Southern,M,No
+C0317,Tapiwa Mbewe,Household,Dedza,Central,M,Yes
+C0318,Esther Mhone,Civil Servant,Dedza,Central,M,No
+C0319,Bright Kumwenda,SME,Rumphi,Northern,F,Yes
+C0320,Chikondi Mkandawire,Household,Mangochi,Southern,F,No
+C0321,Mercy Daka,Household,Thyolo,Southern,M,Yes
+C0322,Patricia Jere,Household,Mzuzu City,Northern,F,No
+C0323,Yamikani Daka,SME,Mzimba,Northern,F,No
+C0324,Dalitso Daka,Hospitality,Rumphi,Northern,M,No
+C0325,Peter Mkandawire,Household,Thyolo,Southern,M,No
+C0326,Brenda Kumwenda,Student,Karonga,Northern,F,Yes
+C0327,Gift Daka,Civil Servant,Blantyre City,Southern,F,No
+C0328,Mercy Banda,SME,Zomba City,Southern,F,No
+C0329,Bright Chimango,SME,Kasungu,Central,F,No
+C0330,Memory Banda,SME,Mzuzu City,Northern,M,No
+C0331,Tapiwa Mkandawire,Household,Lilongwe City,Central,M,Yes
+C0332,Tapiwa Mvula,Student,Thyolo,Southern,F,Yes
+C0333,Mercy Nkhoma,Household,Zomba City,Southern,F,No
+C0334,Lloyd Kumwenda,Household,Zomba City,Southern,M,Yes
+C0335,Dalitso Mhone,Student,Karonga,Northern,M,No
+C0336,Mercy Banda,Household,Thyolo,Southern,M,Yes
+C0337,Tadala Chirwa,Student,Blantyre City,Southern,F,Yes
+C0338,Yamikani Daka,Household,Karonga,Northern,M,No
+C0339,Tapiwa Jere,Student,Lilongwe City,Central,F,No
+C0340,Chikondi Chirwa,SME,Mangochi,Southern,M,Yes
+C0341,Aubrey Mkandawire,Household,Blantyre City,Southern,M,Yes
+C0342,Tapiwa Nkhoma,Household,Kasungu,Central,M,No
+C0343,Gift Phiri,Household,Dedza,Central,F,No
+C0344,Peter Chimango,Student,Salima,Central,M,No
+C0345,Brenda Mkandawire,SME,Karonga,Northern,F,No
+C0346,Chikondi Phiri,Household,Dedza,Central,M,No
+C0347,Thokozani Jere,Student,Kasungu,Central,F,Yes
+C0348,Austin Mhone,Household,Thyolo,Southern,F,Yes
+C0349,Brenda Nkhoma,Household,Kasungu,Central,F,No
+C0350,Memory Chimango,SME,Zomba City,Southern,F,No
+C0351,Fatsani Phiri,SME,Mzuzu City,Northern,F,No
+C0352,Esther Kumwenda,Household,Mzuzu City,Northern,M,No
+C0353,Ellen Daka,SME,Mangochi,Southern,F,Yes
+C0354,Esther Mkandawire,Student,Dedza,Central,F,No
+C0355,Thokozani Phiri,SME,Rumphi,Northern,M,No
+C0356,Chikondi Mbewe,Student,Lilongwe City,Central,M,No
+C0357,Patricia Banda,Household,Zomba City,Southern,F,No
+C0358,Memory Mkandawire,Student,Mangochi,Southern,F,No
+C0359,Ellen Chirwa,Household,Zomba City,Southern,M,No
+C0360,Dalitso Daka,Household,Karonga,Northern,M,No
+C0361,Mercy Jere,SME,Rumphi,Northern,F,No
+C0362,Gift Jere,Household,Dedza,Central,F,No
+C0363,Lloyd Mhone,Civil Servant,Karonga,Northern,F,No
+C0364,Tapiwa Mhone,Household,Mzuzu City,Northern,F,No
+C0365,Mercy Mbewe,SME,Dedza,Central,F,Yes
+C0366,Tadala Daka,Household,Rumphi,Northern,M,No
+C0367,Dalitso Mvula,SME,Rumphi,Northern,F,No
+C0368,Chikondi Mhone,Student,Mzimba,Northern,M,Yes
+C0369,Gift Mbewe,Household,Kasungu,Central,F,Yes
+C0370,Aubrey Chirwa,Household,Dedza,Central,F,No
+C0371,Gift Mbewe,Household,Karonga,Northern,M,No
+C0372,Ellen Chimango,Hospitality,Rumphi,Northern,M,No
+C0373,Bright Mbewe,Hospitality,Kasungu,Central,M,No
+C0374,Brenda Nkhoma,Household,Kasungu,Central,F,No
+C0375,Tadala Kumwenda,Civil Servant,Karonga,Northern,M,No
+C0376,Mphatso Chimango,Household,Dedza,Central,M,No
+C0377,Ellen Daka,Civil Servant,Karonga,Northern,M,No
+C0378,Peter Mbewe,Household,Dedza,Central,M,Yes
+C0379,Dalitso Nkhoma,Hospitality,Zomba City,Southern,M,Yes
+C0380,Mphatso Mkandawire,Hospitality,Zomba City,Southern,M,Yes
+C0381,Ellen Nkhoma,Civil Servant,Mzuzu City,Northern,M,No
+C0382,Mercy Mhone,Household,Kasungu,Central,M,No
+C0383,Mercy Daka,Household,Dedza,Central,F,Yes
+C0384,Mercy Jere,Household,Mangochi,Southern,F,No
+C0385,Memory Phiri,Student,Mangochi,Southern,F,Yes
+C0386,Peter Mvula,Household,Thyolo,Southern,F,Yes
+C0387,Tapiwa Mkandawire,Household,Mangochi,Southern,F,Yes
+C0388,Ellen Kumwenda,Civil Servant,Blantyre City,Southern,F,No
+C0389,Yamikani Nkhoma,SME,Mangochi,Southern,M,No
+C0390,Brenda Banda,Household,Kasungu,Central,M,No
+C0391,Aubrey Chirwa,Household,Kasungu,Central,F,No
+C0392,Brenda Kumwenda,Household,Rumphi,Northern,M,No
+C0393,Ellen Mkandawire,Student,Thyolo,Southern,F,No
+C0394,Thokozani Mkandawire,SME,Thyolo,Southern,M,Yes
+C0395,Brenda Mbewe,Household,Lilongwe City,Central,M,No
+C0396,Dalitso Mvula,Household,Mzimba,Northern,F,No
+C0397,Peter Daka,SME,Karonga,Northern,M,No
+C0398,Mercy Jere,Household,Salima,Central,M,Yes
+C0399,Bright Mkandawire,Civil Servant,Mangochi,Southern,M,Yes
+C0400,Lloyd Chimango,SME,Mangochi,Southern,M,No
+C0401,Peter Chirwa,Civil Servant,Dedza,Central,M,Yes
+C0402,Thokozani Nkhoma,Student,Dedza,Central,F,Yes
+C0403,Peter Chimango,Student,Dedza,Central,F,Yes
+C0404,Thokozani Chimango,Civil Servant,Mangochi,Southern,F,No
+C0405,Thokozani Mvula,Household,Mzimba,Northern,F,Yes
+C0406,Esther Banda,Civil Servant,Salima,Central,F,Yes
+C0407,Tadala Mbewe,SME,Karonga,Northern,M,No
+C0408,Fatsani Mvula,Hospitality,Blantyre City,Southern,M,No
+C0409,Thokozani Mbewe,Civil Servant,Mzimba,Northern,F,No
+C0410,Peter Chimango,SME,Karonga,Northern,F,Yes
+C0411,Gift Mvula,Student,Salima,Central,F,No
+C0412,Aubrey Mvula,Household,Lilongwe City,Central,F,Yes
+C0413,Memory Chimango,Hospitality,Dedza,Central,M,No
+C0414,Tadala Mvula,Hospitality,Zomba City,Southern,M,No
+C0415,Thokozani Kumwenda,Household,Kasungu,Central,M,No
+C0416,Lloyd Mhone,Household,Mzimba,Northern,F,No
+C0417,Peter Banda,Civil Servant,Mangochi,Southern,F,Yes
+C0418,Fatsani Chirwa,Student,Kasungu,Central,F,No
+C0419,Ellen Jere,Civil Servant,Dedza,Central,F,Yes
+C0420,Peter Phiri,Household,Blantyre City,Southern,M,Yes
+C0421,Aubrey Daka,Household,Mangochi,Southern,F,Yes
+C0422,Patricia Mvula,Student,Dedza,Central,F,No
+C0423,Mercy Mvula,Civil Servant,Karonga,Northern,F,No
+C0424,Ellen Banda,Household,Mzuzu City,Northern,M,Yes
+C0425,Dalitso Banda,Household,Mzimba,Northern,F,No
+C0426,Tadala Phiri,Student,Kasungu,Central,F,No
+C0427,Gift Nkhoma,Civil Servant,Mzimba,Northern,M,Yes
+C0428,Tapiwa Jere,Student,Blantyre City,Southern,F,No
+C0429,Chikondi Mvula,Civil Servant,Lilongwe City,Central,F,No
+C0430,Ellen Chirwa,Student,Rumphi,Northern,M,No
+C0431,Mphatso Kumwenda,Civil Servant,Karonga,Northern,F,No
+C0432,Patricia Chirwa,Household,Kasungu,Central,F,No
+C0433,Memory Chirwa,Student,Kasungu,Central,F,Yes
+C0434,Austin Daka,Household,Kasungu,Central,F,Yes
+C0435,Dalitso Chirwa,Household,Mzuzu City,Northern,F,No
+C0436,Gift Mvula,SME,Kasungu,Central,M,No
+C0437,Peter Kumwenda,SME,Kasungu,Central,M,No
+C0438,Patricia Mhone,Household,Blantyre City,Southern,M,No
+C0439,Gift Chimango,Student,Dedza,Central,F,Yes
+C0440,Brenda Mbewe,Student,Kasungu,Central,M,Yes
+C0441,Aubrey Mkandawire,Household,Kasungu,Central,F,No
+C0442,Lloyd Mhone,Household,Zomba City,Southern,M,No
+C0443,Mphatso Chirwa,Household,Kasungu,Central,F,Yes
+C0444,Brenda Phiri,Household,Salima,Central,F,No
+C0445,Mphatso Jere,Household,Blantyre City,Southern,F,Yes
+C0446,Lloyd Chimango,SME,Thyolo,Southern,F,Yes
+C0447,Memory Phiri,Household,Thyolo,Southern,M,Yes
+C0448,Memory Chirwa,SME,Mzimba,Northern,F,Yes
+C0449,Patricia Chirwa,Household,Salima,Central,M,No
+C0450,Patricia Banda,Household,Salima,Central,F,No
+C0451,Peter Mvula,Student,Blantyre City,Southern,F,Yes
+C0452,Tapiwa Mbewe,Household,Mzimba,Northern,M,No
+C0453,Gift Kumwenda,Civil Servant,Mzuzu City,Northern,M,Yes
+C0454,Chikondi Mhone,SME,Kasungu,Central,F,Yes
+C0455,Ellen Mhone,Student,Mzuzu City,Northern,F,Yes
+C0456,Tapiwa Jere,SME,Kasungu,Central,M,No
+C0457,Dalitso Mvula,Household,Mzuzu City,Northern,F,No
+C0458,Yamikani Mvula,Civil Servant,Mzimba,Northern,F,Yes
+C0459,Peter Chirwa,Household,Lilongwe City,Central,M,No
+C0460,Gift Mhone,Civil Servant,Mangochi,Southern,F,No
+C0461,Bright Nkhoma,SME,Kasungu,Central,F,No
+C0462,Esther Banda,Civil Servant,Lilongwe City,Central,M,Yes
+C0463,Peter Jere,Hospitality,Zomba City,Southern,M,No
+C0464,Tapiwa Daka,Hospitality,Zomba City,Southern,F,Yes
+C0465,Mphatso Mhone,Student,Rumphi,Northern,F,No
+C0466,Aubrey Jere,Hospitality,Zomba City,Southern,M,Yes
+C0467,Peter Mkandawire,Household,Mangochi,Southern,F,Yes
+C0468,Ellen Phiri,Household,Zomba City,Southern,M,No
+C0469,Tapiwa Mbewe,Civil Servant,Mzuzu City,Northern,F,Yes
+C0470,Tadala Phiri,Student,Lilongwe City,Central,F,Yes
+C0471,Esther Banda,Household,Kasungu,Central,M,No
+C0472,Mphatso Mkandawire,Hospitality,Karonga,Northern,F,No
+C0473,Aubrey Nkhoma,Hospitality,Salima,Central,F,Yes
+C0474,Yamikani Kumwenda,Household,Zomba City,Southern,M,Yes
+C0475,Esther Mhone,Student,Thyolo,Southern,M,No
+C0476,Lloyd Mhone,Household,Salima,Central,F,No
+C0477,Peter Banda,Household,Thyolo,Southern,F,No
+C0478,Thokozani Jere,Household,Dedza,Central,M,No
+C0479,Thokozani Banda,Civil Servant,Blantyre City,Southern,F,Yes
+C0480,Yamikani Kumwenda,Student,Mzuzu City,Northern,F,Yes
+C0481,Mphatso Mvula,Household,Salima,Central,M,Yes
+C0482,Peter Mbewe,Household,Thyolo,Southern,M,No
+C0483,Chikondi Banda,Household,Salima,Central,F,Yes
+C0484,Mphatso Nkhoma,Household,Zomba City,Southern,F,Yes
+C0485,Ellen Phiri,Household,Karonga,Northern,M,No
+C0486,Mercy Chimango,Household,Rumphi,Northern,M,Yes
+C0487,Thokozani Mbewe,Household,Mangochi,Southern,F,No
+C0488,Dalitso Chirwa,Household,Dedza,Central,M,Yes
+C0489,Mercy Chimango,Civil Servant,Mangochi,Southern,F,No
+C0490,Aubrey Chimango,Student,Thyolo,Southern,F,No
+C0491,Austin Kumwenda,Civil Servant,Mzimba,Northern,F,Yes
+C0492,Austin Mkandawire,Household,Karonga,Northern,M,No
+C0493,Mercy Kumwenda,Student,Rumphi,Northern,F,No
+C0494,Tadala Mhone,Student,Dedza,Central,F,No
+C0495,Austin Nkhoma,Household,Mangochi,Southern,F,Yes
+C0496,Memory Mhone,SME,Thyolo,Southern,F,No
+C0497,Brenda Phiri,Household,Rumphi,Northern,F,No
+C0498,Esther Mhone,Hospitality,Lilongwe City,Central,M,No
+C0499,Esther Kumwenda,Household,Zomba City,Southern,M,No
+C0500,Dalitso Mkandawire,SME,Karonga,Northern,M,Yes
+C0501,Chikondi Mhone,Hospitality,Rumphi,Northern,F,No
+C0502,Brenda Kumwenda,Student,Mzimba,Northern,F,No
+C0503,Tadala Mkandawire,Household,Rumphi,Northern,F,Yes
+C0504,Aubrey Mvula,Hospitality,Lilongwe City,Central,M,Yes
+C0505,Fatsani Chirwa,Civil Servant,Mzuzu City,Northern,F,Yes
+C0506,Ellen Jere,Household,Zomba City,Southern,M,No
+C0507,Tapiwa Kumwenda,Household,Mzuzu City,Northern,F,No
+C0508,Esther Banda,Household,Mzuzu City,Northern,M,No
+C0509,Gift Nkhoma,Household,Lilongwe City,Central,F,Yes
+C0510,Ellen Mvula,Student,Zomba City,Southern,F,Yes
+C0511,Ellen Phiri,Student,Kasungu,Central,M,No
+C0512,Esther Jere,Household,Kasungu,Central,M,No
+C0513,Brenda Nkhoma,Civil Servant,Mangochi,Southern,M,No
+C0514,Mphatso Mkandawire,Civil Servant,Mangochi,Southern,M,Yes
+C0515,Memory Mhone,SME,Mzuzu City,Northern,F,No
+C0516,Bright Phiri,Hospitality,Blantyre City,Southern,F,No
+C0517,Yamikani Kumwenda,Student,Rumphi,Northern,F,Yes
+C0518,Bright Banda,Hospitality,Kasungu,Central,M,No
+C0519,Austin Chirwa,Household,Dedza,Central,M,Yes
+C0520,Tadala Mbewe,Hospitality,Karonga,Northern,F,No
+C0521,Memory Mkandawire,Household,Karonga,Northern,F,Yes
+C0522,Tapiwa Jere,Household,Zomba City,Southern,M,No
+C0523,Mphatso Mbewe,Household,Zomba City,Southern,F,Yes
+C0524,Memory Banda,SME,Mzimba,Northern,F,Yes
+C0525,Brenda Chimango,Student,Blantyre City,Southern,F,No
+C0526,Peter Phiri,Student,Mangochi,Southern,F,No
+C0527,Aubrey Mkandawire,Student,Blantyre City,Southern,F,No
+C0528,Tadala Jere,Civil Servant,Mangochi,Southern,F,Yes
+C0529,Aubrey Mkandawire,SME,Lilongwe City,Central,M,Yes
+C0530,Tadala Chirwa,Student,Zomba City,Southern,F,Yes
+C0531,Dalitso Banda,Student,Blantyre City,Southern,M,No
+C0532,Fatsani Phiri,Household,Kasungu,Central,F,No
+C0533,Memory Daka,Household,Zomba City,Southern,M,No
+C0534,Mphatso Mbewe,Civil Servant,Mzimba,Northern,F,No
+C0535,Brenda Banda,Hospitality,Lilongwe City,Central,M,Yes
+C0536,Fatsani Nkhoma,Civil Servant,Rumphi,Northern,F,Yes
+C0537,Tadala Mhone,Hospitality,Dedza,Central,F,No
+C0538,Tapiwa Phiri,Household,Lilongwe City,Central,F,No
+C0539,Peter Mvula,Household,Rumphi,Northern,M,No
+C0540,Peter Daka,Household,Rumphi,Northern,F,No
+C0541,Ellen Nkhoma,Household,Salima,Central,M,No
+C0542,Peter Chirwa,Civil Servant,Thyolo,Southern,M,Yes
+C0543,Dalitso Banda,SME,Thyolo,Southern,M,No
+C0544,Peter Jere,SME,Mangochi,Southern,M,Yes
+C0545,Austin Mkandawire,SME,Thyolo,Southern,F,No
+C0546,Bright Mhone,Household,Thyolo,Southern,F,No
+C0547,Mphatso Chirwa,SME,Zomba City,Southern,M,Yes
+C0548,Tadala Banda,Civil Servant,Salima,Central,F,Yes
+C0549,Patricia Kumwenda,Household,Karonga,Northern,M,No
+C0550,Peter Phiri,Household,Zomba City,Southern,F,No
+C0551,Aubrey Daka,Student,Rumphi,Northern,F,No
+C0552,Lloyd Mvula,Household,Rumphi,Northern,F,No
+C0553,Memory Chirwa,Student,Kasungu,Central,F,No
+C0554,Memory Mkandawire,Household,Blantyre City,Southern,F,No
+C0555,Brenda Mkandawire,Household,Mangochi,Southern,F,Yes
+C0556,Mercy Kumwenda,SME,Karonga,Northern,F,No
+C0557,Tapiwa Daka,Household,Dedza,Central,M,No
+C0558,Memory Mhone,Household,Zomba City,Southern,M,No
+C0559,Mphatso Banda,Household,Mangochi,Southern,F,Yes
+C0560,Gift Phiri,SME,Mzuzu City,Northern,F,No
+C0561,Thokozani Nkhoma,SME,Kasungu,Central,F,Yes
+C0562,Ellen Chirwa,Household,Salima,Central,M,Yes
+C0563,Dalitso Chimango,Household,Dedza,Central,M,No
+C0564,Thokozani Daka,Student,Blantyre City,Southern,F,No
+C0565,Mercy Mvula,Hospitality,Mangochi,Southern,M,No
+C0566,Dalitso Mkandawire,SME,Dedza,Central,F,No
+C0567,Yamikani Mvula,Household,Karonga,Northern,M,No
+C0568,Chikondi Kumwenda,Household,Dedza,Central,M,Yes
+C0569,Mphatso Chimango,Household,Lilongwe City,Central,M,Yes
+C0570,Dalitso Daka,Student,Kasungu,Central,F,Yes
+C0571,Patricia Daka,SME,Lilongwe City,Central,F,Yes
+C0572,Esther Jere,Civil Servant,Mzimba,Northern,M,No
+C0573,Ellen Jere,Hospitality,Salima,Central,M,No
+C0574,Mphatso Chimango,Household,Karonga,Northern,M,No
+C0575,Esther Banda,Household,Rumphi,Northern,M,Yes
+C0576,Tapiwa Chirwa,Household,Mzuzu City,Northern,F,Yes
+C0577,Yamikani Kumwenda,SME,Mangochi,Southern,M,No
+C0578,Austin Mbewe,Hospitality,Thyolo,Southern,F,No
+C0579,Lloyd Daka,SME,Zomba City,Southern,F,Yes
+C0580,Esther Daka,Civil Servant,Rumphi,Northern,M,Yes
+C0581,Esther Mvula,Household,Zomba City,Southern,M,No
+C0582,Fatsani Chimango,Household,Salima,Central,F,No
+C0583,Peter Banda,Household,Karonga,Northern,M,No
+C0584,Chikondi Jere,Household,Rumphi,Northern,F,Yes
+C0585,Memory Chimango,Student,Karonga,Northern,M,No
+C0586,Aubrey Nkhoma,Civil Servant,Mzimba,Northern,M,Yes
+C0587,Yamikani Chirwa,SME,Rumphi,Northern,F,Yes
+C0588,Dalitso Mvula,Household,Thyolo,Southern,M,Yes
+C0589,Lloyd Mkandawire,Hospitality,Karonga,Northern,M,Yes
+C0590,Dalitso Phiri,Civil Servant,Mangochi,Southern,M,No
+C0591,Mphatso Mvula,Hospitality,Blantyre City,Southern,M,Yes
+C0592,Chikondi Nkhoma,Household,Salima,Central,F,Yes
+C0593,Ellen Mbewe,Household,Rumphi,Northern,M,No
+C0594,Thokozani Kumwenda,Household,Mzimba,Northern,F,No
+C0595,Tapiwa Banda,Household,Thyolo,Southern,F,Yes
+C0596,Aubrey Nkhoma,Household,Rumphi,Northern,M,No
+C0597,Fatsani Mvula,SME,Mzimba,Northern,F,No
+C0598,Bright Daka,Hospitality,Lilongwe City,Central,M,No
+C0599,Chikondi Mhone,Household,Blantyre City,Southern,M,Yes
+C0600,Esther Phiri,Household,Salima,Central,M,Yes
+C0601,Yamikani Chirwa,Student,Lilongwe City,Central,F,No
+C0602,Mercy Mhone,Household,Thyolo,Southern,M,No
+C0603,Mphatso Kumwenda,Hospitality,Mzimba,Northern,M,No
+C0604,Tapiwa Mhone,Student,Thyolo,Southern,M,Yes
+C0605,Aubrey Chimango,Household,Kasungu,Central,F,No
+C0606,Fatsani Mbewe,Household,Rumphi,Northern,M,Yes
+C0607,Aubrey Chimango,Civil Servant,Dedza,Central,M,No
+C0608,Lloyd Kumwenda,Civil Servant,Zomba City,Southern,F,No
+C0609,Dalitso Mbewe,Household,Dedza,Central,M,No
+C0610,Mercy Mvula,SME,Mangochi,Southern,F,No
+C0611,Yamikani Nkhoma,Student,Zomba City,Southern,F,No
+C0612,Peter Banda,Household,Mzimba,Northern,F,Yes
+C0613,Brenda Chirwa,SME,Zomba City,Southern,M,No
+C0614,Fatsani Chimango,Household,Dedza,Central,M,No
+C0615,Bright Chirwa,Student,Blantyre City,Southern,F,Yes
+C0616,Mercy Mvula,Household,Karonga,Northern,F,Yes
+C0617,Yamikani Chirwa,Hospitality,Blantyre City,Southern,F,No
+C0618,Bright Mvula,Student,Zomba City,Southern,F,No
+C0619,Lloyd Jere,SME,Blantyre City,Southern,M,Yes
+C0620,Peter Kumwenda,Household,Mzimba,Northern,F,Yes
+C0621,Brenda Nkhoma,SME,Thyolo,Southern,F,No
+C0622,Peter Mbewe,Household,Salima,Central,F,No
+C0623,Peter Mkandawire,Student,Mzimba,Northern,F,No
+C0624,Bright Chimango,Household,Zomba City,Southern,F,Yes
+C0625,Tapiwa Jere,Student,Thyolo,Southern,M,No
+C0626,Aubrey Chirwa,Household,Karonga,Northern,M,No
+C0627,Memory Mkandawire,Hospitality,Rumphi,Northern,F,No
+C0628,Fatsani Banda,Civil Servant,Blantyre City,Southern,F,No
+C0629,Lloyd Chirwa,Civil Servant,Karonga,Northern,F,No
+C0630,Fatsani Mvula,Household,Mzimba,Northern,F,No
+C0631,Patricia Daka,Student,Dedza,Central,F,Yes
+C0632,Esther Mvula,Civil Servant,Zomba City,Southern,M,Yes
+C0633,Aubrey Kumwenda,Household,Dedza,Central,F,Yes
+C0634,Dalitso Daka,Civil Servant,Mzuzu City,Northern,M,No
+C0635,Tadala Nkhoma,Household,Dedza,Central,F,No
+C0636,Fatsani Chimango,Household,Kasungu,Central,F,No
+C0637,Tadala Nkhoma,Household,Lilongwe City,Central,F,Yes
+C0638,Ellen Jere,Student,Dedza,Central,F,Yes
+C0639,Peter Mbewe,Household,Dedza,Central,F,Yes
+C0640,Patricia Chirwa,Household,Mzimba,Northern,F,No
+C0641,Peter Mkandawire,Hospitality,Mangochi,Southern,F,No
+C0642,Fatsani Daka,Hospitality,Zomba City,Southern,F,No
+C0643,Lloyd Mkandawire,Household,Karonga,Northern,M,No
+C0644,Gift Jere,Household,Kasungu,Central,M,No
+C0645,Bright Mkandawire,Household,Lilongwe City,Central,F,No
+C0646,Austin Banda,Household,Rumphi,Northern,F,Yes
+C0647,Patricia Mkandawire,SME,Mangochi,Southern,M,Yes
+C0648,Patricia Kumwenda,Household,Thyolo,Southern,M,Yes
+C0649,Lloyd Jere,SME,Dedza,Central,M,No
+C0650,Austin Mkandawire,Household,Lilongwe City,Central,F,No
+C0651,Esther Kumwenda,Household,Zomba City,Southern,M,No
+C0652,Gift Chimango,Civil Servant,Rumphi,Northern,F,No
+C0653,Chikondi Phiri,Household,Mzimba,Northern,M,No
+C0654,Austin Chirwa,SME,Dedza,Central,F,No
+C0655,Memory Mhone,Household,Thyolo,Southern,F,No
+C0656,Lloyd Kumwenda,Household,Dedza,Central,F,No
+C0657,Dalitso Mvula,SME,Thyolo,Southern,M,Yes
+C0658,Patricia Mkandawire,Household,Karonga,Northern,M,No
+C0659,Brenda Jere,Household,Zomba City,Southern,F,No
+C0660,Chikondi Mkandawire,Household,Mzuzu City,Northern,F,No
+C0661,Mphatso Phiri,Student,Mangochi,Southern,M,No
+C0662,Yamikani Chirwa,Hospitality,Dedza,Central,M,No
+C0663,Bright Phiri,Household,Lilongwe City,Central,M,No
+C0664,Aubrey Nkhoma,Household,Dedza,Central,F,Yes
+C0665,Gift Daka,Student,Dedza,Central,F,No
+C0666,Ellen Daka,Household,Kasungu,Central,F,No
+C0667,Yamikani Kumwenda,Civil Servant,Blantyre City,Southern,M,No
+C0668,Austin Jere,Student,Zomba City,Southern,M,Yes
+C0669,Fatsani Banda,Household,Mzimba,Northern,F,No
+C0670,Yamikani Phiri,Household,Blantyre City,Southern,M,No
+C0671,Mercy Daka,SME,Salima,Central,F,No
+C0672,Thokozani Mhone,Household,Dedza,Central,F,Yes
+C0673,Patricia Phiri,SME,Salima,Central,M,No
+C0674,Yamikani Chirwa,Hospitality,Rumphi,Northern,M,No
+C0675,Peter Mhone,Household,Rumphi,Northern,M,No
+C0676,Mercy Nkhoma,Hospitality,Blantyre City,Southern,F,No
+C0677,Memory Phiri,Household,Lilongwe City,Central,M,Yes
+C0678,Mphatso Jere,Student,Rumphi,Northern,F,Yes
+C0679,Austin Mvula,Civil Servant,Mangochi,Southern,F,Yes
+C0680,Aubrey Mhone,SME,Lilongwe City,Central,F,No
+C0681,Yamikani Mkandawire,Civil Servant,Zomba City,Southern,M,No
+C0682,Patricia Mvula,Household,Kasungu,Central,M,Yes
+C0683,Mphatso Banda,Student,Thyolo,Southern,F,No
+C0684,Aubrey Kumwenda,Student,Mzuzu City,Northern,M,Yes
+C0685,Mphatso Mhone,Household,Blantyre City,Southern,F,No
+C0686,Dalitso Banda,Hospitality,Mangochi,Southern,F,No
+C0687,Aubrey Mhone,Household,Kasungu,Central,M,No
+C0688,Gift Chimango,SME,Dedza,Central,F,No
+C0689,Yamikani Banda,Household,Blantyre City,Southern,F,No
+C0690,Patricia Mvula,Student,Mangochi,Southern,F,No
+C0691,Patricia Daka,Household,Dedza,Central,F,No
+C0692,Mphatso Mbewe,Household,Blantyre City,Southern,M,Yes
+C0693,Peter Mkandawire,Civil Servant,Lilongwe City,Central,F,No
+C0694,Austin Kumwenda,SME,Zomba City,Southern,M,Yes
+C0695,Yamikani Jere,Household,Mzimba,Northern,F,Yes
+C0696,Memory Banda,Student,Mzuzu City,Northern,M,No
+C0697,Thokozani Nkhoma,Household,Mangochi,Southern,F,Yes
+C0698,Lloyd Mbewe,Household,Thyolo,Southern,M,No
+C0699,Tapiwa Kumwenda,Household,Karonga,Northern,F,No
+C0700,Yamikani Chimango,Household,Mangochi,Southern,M,Yes
